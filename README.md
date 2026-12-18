@@ -1,4 +1,6 @@
 # AwesomeVideo MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vhmartinezm-awesomevideo-mcp-7e8d8b8a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vhmartinezm-awesomevideo-mcp-7e8d8b8a)
+
 
 **Video editing API for AI agents: captions, translation, dubbing in 17 languages, 9:16 shorts.**
 
